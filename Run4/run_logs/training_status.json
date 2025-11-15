@@ -1,0 +1,47 @@
+{
+    "BallAgent": {
+        "checkpoints": [
+            {
+                "steps": 499880,
+                "file_path": "results\\Run4\\BallAgent\\BallAgent-499880.onnx",
+                "reward": 7.9581825299696485,
+                "creation_time": 1763217137.124795,
+                "auxillary_file_paths": [
+                    "results\\Run4\\BallAgent\\BallAgent-499880.pt"
+                ]
+            },
+            {
+                "steps": 999889,
+                "file_path": "results\\Run4\\BallAgent\\BallAgent-999889.onnx",
+                "reward": 11.695789894304777,
+                "creation_time": 1763218767.2950313,
+                "auxillary_file_paths": [
+                    "results\\Run4\\BallAgent\\BallAgent-999889.pt"
+                ]
+            },
+            {
+                "steps": 1000017,
+                "file_path": "results\\Run4\\BallAgent\\BallAgent-1000017.onnx",
+                "reward": 11.695789894304777,
+                "creation_time": 1763218767.3470433,
+                "auxillary_file_paths": [
+                    "results\\Run4\\BallAgent\\BallAgent-1000017.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 1000017,
+            "file_path": "results\\Run4\\BallAgent.onnx",
+            "reward": 11.695789894304777,
+            "creation_time": 1763218767.3470433,
+            "auxillary_file_paths": [
+                "results\\Run4\\BallAgent\\BallAgent-1000017.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.28.0",
+        "torch_version": "1.12.1+cpu"
+    }
+}
